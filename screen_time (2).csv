@@ -1,0 +1,151 @@
+date,app_name,usage_minutes,category,hour
+2026-04-1,Instagram,162,Social,0
+2026-04-1,YouTube,118,Entertainment,5
+2026-04-1,WhatsApp,164,Communication,16
+2026-04-1,VS Code,78,Productivity,22
+2026-04-1,Chrome,127,Work,10
+2026-04-2,Instagram,41,Social,20
+2026-04-2,YouTube,133,Entertainment,21
+2026-04-2,WhatsApp,132,Communication,16
+2026-04-2,VS Code,117,Productivity,3
+2026-04-2,Chrome,170,Work,5
+2026-04-3,Instagram,85,Social,2
+2026-04-3,YouTube,49,Entertainment,2
+2026-04-3,WhatsApp,73,Communication,14
+2026-04-3,VS Code,10,Productivity,7
+2026-04-3,Chrome,15,Work,4
+2026-04-4,Instagram,21,Social,10
+2026-04-4,YouTube,155,Entertainment,18
+2026-04-4,WhatsApp,161,Communication,7
+2026-04-4,VS Code,36,Productivity,20
+2026-04-4,Chrome,52,Work,2
+2026-04-5,Instagram,168,Social,1
+2026-04-5,YouTube,84,Entertainment,15
+2026-04-5,WhatsApp,60,Communication,8
+2026-04-5,VS Code,121,Productivity,8
+2026-04-5,Chrome,124,Work,1
+2026-04-6,Instagram,176,Social,9
+2026-04-6,YouTube,57,Entertainment,7
+2026-04-6,WhatsApp,56,Communication,9
+2026-04-6,VS Code,26,Productivity,23
+2026-04-6,Chrome,130,Work,11
+2026-04-7,Instagram,102,Social,6
+2026-04-7,YouTube,67,Entertainment,20
+2026-04-7,WhatsApp,164,Communication,2
+2026-04-7,VS Code,129,Productivity,21
+2026-04-7,Chrome,68,Work,1
+2026-04-8,Instagram,162,Social,10
+2026-04-8,YouTube,101,Entertainment,2
+2026-04-8,WhatsApp,83,Communication,23
+2026-04-8,VS Code,26,Productivity,0
+2026-04-8,Chrome,40,Work,17
+2026-04-9,Instagram,93,Social,23
+2026-04-9,YouTube,113,Entertainment,21
+2026-04-9,WhatsApp,109,Communication,7
+2026-04-9,VS Code,56,Productivity,11
+2026-04-9,Chrome,155,Work,16
+2026-04-10,Instagram,54,Social,22
+2026-04-10,YouTube,81,Entertainment,22
+2026-04-10,WhatsApp,156,Communication,20
+2026-04-10,VS Code,66,Productivity,12
+2026-04-10,Chrome,76,Work,19
+2026-04-11,Instagram,94,Social,8
+2026-04-11,YouTube,108,Entertainment,2
+2026-04-11,WhatsApp,144,Communication,7
+2026-04-11,VS Code,108,Productivity,4
+2026-04-11,Chrome,121,Work,14
+2026-04-12,Instagram,80,Social,17
+2026-04-12,YouTube,144,Entertainment,23
+2026-04-12,WhatsApp,116,Communication,22
+2026-04-12,VS Code,83,Productivity,8
+2026-04-12,Chrome,33,Work,13
+2026-04-13,Instagram,167,Social,18
+2026-04-13,YouTube,34,Entertainment,0
+2026-04-13,WhatsApp,177,Communication,4
+2026-04-13,VS Code,73,Productivity,13
+2026-04-13,Chrome,169,Work,20
+2026-04-14,Instagram,51,Social,2
+2026-04-14,YouTube,115,Entertainment,21
+2026-04-14,WhatsApp,157,Communication,23
+2026-04-14,VS Code,164,Productivity,5
+2026-04-14,Chrome,53,Work,9
+2026-04-15,Instagram,85,Social,21
+2026-04-15,YouTube,164,Entertainment,7
+2026-04-15,WhatsApp,23,Communication,6
+2026-04-15,VS Code,142,Productivity,21
+2026-04-15,Chrome,28,Work,1
+2026-04-16,Instagram,104,Social,20
+2026-04-16,YouTube,153,Entertainment,0
+2026-04-16,WhatsApp,143,Communication,4
+2026-04-16,VS Code,34,Productivity,21
+2026-04-16,Chrome,81,Work,20
+2026-04-17,Instagram,45,Social,13
+2026-04-17,YouTube,10,Entertainment,2
+2026-04-17,WhatsApp,125,Communication,13
+2026-04-17,VS Code,65,Productivity,6
+2026-04-17,Chrome,40,Work,14
+2026-04-18,Instagram,125,Social,15
+2026-04-18,YouTube,25,Entertainment,20
+2026-04-18,WhatsApp,49,Communication,18
+2026-04-18,VS Code,98,Productivity,17
+2026-04-18,Chrome,128,Work,10
+2026-04-19,Instagram,98,Social,2
+2026-04-19,YouTube,86,Entertainment,10
+2026-04-19,WhatsApp,12,Communication,12
+2026-04-19,VS Code,176,Productivity,21
+2026-04-19,Chrome,82,Work,4
+2026-04-20,Instagram,90,Social,18
+2026-04-20,YouTube,112,Entertainment,14
+2026-04-20,WhatsApp,76,Communication,20
+2026-04-20,VS Code,152,Productivity,14
+2026-04-20,Chrome,93,Work,17
+2026-04-21,Instagram,87,Social,12
+2026-04-21,YouTube,11,Entertainment,17
+2026-04-21,WhatsApp,23,Communication,10
+2026-04-21,VS Code,171,Productivity,21
+2026-04-21,Chrome,57,Work,2
+2026-04-22,Instagram,17,Social,9
+2026-04-22,YouTube,108,Entertainment,5
+2026-04-22,WhatsApp,47,Communication,15
+2026-04-22,VS Code,123,Productivity,13
+2026-04-22,Chrome,132,Work,4
+2026-04-23,Instagram,63,Social,10
+2026-04-23,YouTube,172,Entertainment,17
+2026-04-23,WhatsApp,172,Communication,18
+2026-04-23,VS Code,76,Productivity,0
+2026-04-23,Chrome,127,Work,0
+2026-04-24,Instagram,72,Social,19
+2026-04-24,YouTube,104,Entertainment,7
+2026-04-24,WhatsApp,113,Communication,1
+2026-04-24,VS Code,135,Productivity,23
+2026-04-24,Chrome,138,Work,4
+2026-04-25,Instagram,103,Social,21
+2026-04-25,YouTube,108,Entertainment,18
+2026-04-25,WhatsApp,54,Communication,10
+2026-04-25,VS Code,168,Productivity,0
+2026-04-25,Chrome,23,Work,18
+2026-04-26,Instagram,162,Social,21
+2026-04-26,YouTube,99,Entertainment,2
+2026-04-26,WhatsApp,155,Communication,0
+2026-04-26,VS Code,153,Productivity,16
+2026-04-26,Chrome,106,Work,3
+2026-04-27,Instagram,92,Social,0
+2026-04-27,YouTube,139,Entertainment,9
+2026-04-27,WhatsApp,36,Communication,14
+2026-04-27,VS Code,34,Productivity,1
+2026-04-27,Chrome,87,Work,4
+2026-04-28,Instagram,98,Social,11
+2026-04-28,YouTube,175,Entertainment,19
+2026-04-28,WhatsApp,118,Communication,0
+2026-04-28,VS Code,106,Productivity,3
+2026-04-28,Chrome,138,Work,5
+2026-04-29,Instagram,70,Social,10
+2026-04-29,YouTube,27,Entertainment,4
+2026-04-29,WhatsApp,29,Communication,2
+2026-04-29,VS Code,120,Productivity,17
+2026-04-29,Chrome,147,Work,4
+2026-04-30,Instagram,28,Social,21
+2026-04-30,YouTube,149,Entertainment,11
+2026-04-30,WhatsApp,140,Communication,7
+2026-04-30,VS Code,46,Productivity,23
+2026-04-30,Chrome,70,Work,1
